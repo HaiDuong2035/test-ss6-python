@@ -6,7 +6,7 @@ while True:
     if input_pass == password:
         print('Đăng nhập thành công')
         break
-    elif count == 2:
+    elif count == 3:
         print('Tài khoản đã bị khóa')
         break
     else:
